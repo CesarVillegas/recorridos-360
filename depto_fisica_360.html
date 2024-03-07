@@ -1,0 +1,154 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="css/estilo.css">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script type="text/javascript" src="js/jquery-3.7.1.min.js"></script>
+    <script type="text/javascript" src="js/aframe.min.js"></script>
+    <script type="text/javascript" src="js/depto_fisica.js"></script>
+    <script type="text/javascript" src="js/bootstrap.min.js"></script>
+  </head>
+  <body>
+   
+<!-- Page -->
+<section class="section-20">
+    <!-- Mapa asociados a las escenas -->
+    <div class="menu_aframe"><a id="ficha" style="color: #fff; display: none;" onclick="ficha_modal()">Ficha</a></div>
+
+    <!-- Menu Superior -->
+    <div class="menu_titulo">
+        <div id="titulo" class="titulo_escena">Departamento Física</div>
+        <div id="salir" class="subtitulo_escena"><a href="index.html" style="color: white;">Salir Recorrido</a></div>
+    </div>
+
+
+    <a-scene id="escena" raycaster="objects: .click_mouse" cursor="rayOrigin: mouse"  style="width: 100%; height: 100%;position: absolute; top: 0; left: 0;" loading-screen="dotsColor: white; backgroundColor: black"  vr-mode-ui="enabled: false">
+        <a-entity id='cameraWrapper' rotation="0 90 0">
+            <a-camera id="camera" look-controls wasd-controls-enabled="false"></a-camera>
+        </a-entity>
+        <a-assets>
+            <img id="enter" src="images/enter-icon.png">
+            <img id="arrow" src="images/up-icon.png">
+            <img id="exit" src="images/exit-icon.png">
+            <img id="ladder" src="images/escalera-subir.png">
+            <img id="ladder_izq" src="images/escalera-izq.png">
+            <img id="sky_hall_central" src="images/fisica/primer-piso/hall-entrada.jpg">
+            <img id="sky_primer_pasillo_sur" src="images/fisica/primer-piso/escalera-1er-piso-ala-sur.jpg">
+            <img id="sky_primer_hall_norte" src="images/fisica/primer-piso/pasillo-ala-norte.jpg">
+            <img id="sky_sala_doctorado1" src="images/fisica/primer-piso/sala-doctorado-1.jpg">
+            <img id="sky_sala_doctorado2" src="images/fisica/primer-piso/sala-doctorado-2.jpg">
+            <img id="sky_primer_hall_sur" src="images/fisica/primer-piso/pasillo-ala-sur.jpg">
+            <img id="sky_sur_salon_anfiteatro" src="images/fisica/primer-piso/salon-anfiteatro.jpg">
+            <img id="sky_sur_anfiteatro" src="images/fisica/primer-piso/anfiteatro-ala-sur.jpg">
+            <img id="sky_pasillo_norte_ofic_3" src="images/fisica/primer-piso/sala-doctorado-3.jpg">
+            <img id="sky_pasillo_norte_ofic_4" src="images/fisica/primer-piso/sala-doctorado-4.jpg">
+            <img id="sky_pasillo_norte_flecha_norte" src="images/fisica/primer-piso/final-pasillo-ala-norte.jpg">
+            <img id="sky_segundo_pasillo_norte" src="images/fisica/segundo-piso/pasillo-ala-norte.jpg">
+            <img id="sky_sala_computacion" src="images/fisica/primer-piso/sala-de-computacion.jpg">
+            <img id="sky_sala_seminario" src="images/fisica/primer-piso/sala-de-seminario.jpg">
+            <img id="sky_primer_hall_up" src="images/fisica/segundo-piso/frente-ascensor.jpg">
+            <img id="sky_tercer_piso_ascensor" src="images/fisica/tercer-piso/pasillo-3er-piso-asensor.jpg">
+            <img id="sky_segundo_pasillo_sur" src="images/fisica/segundo-piso/pasillo-ala-sur.jpg">
+            <img id="sky_segundo_pasillo_sur_der" src="images/fisica/segundo-piso/sala-postgrados-2.jpg">
+            <img id="sky_segundo_pasillo_norte" src="images/fisica/segundo-piso/pasillo-ala-norte.jpg">
+            <img id="sky_segundo_pasillo_norte_izq" src="images/fisica/segundo-piso/sala-postgrados-1.jpg">
+            <img id="sky_oficina_facundo" src="images/fisica/segundo-piso/oficina-facundo.jpg">
+            <img id="sky_oficina_douglas" src="images/fisica/segundo-piso/oficina-douglas.jpg">
+            <img id="sky_tercer_pasillo_salon_facultad" src="images/fisica/tercer-piso/salon-de-la-facultad.jpg">
+            <img id="sky_tercer_pasillo_sur" src="images/fisica/tercer-piso/pasillo-3er-piso-ala-sur.jpg">
+            <img id="sky_sala_sesiones" src="images/fisica/tercer-piso/sala-sesiones.jpg">
+            <img id="sky_tercer_pasillo_norte" src="images/fisica/tercer-piso/pasillo-3er-piso-ala-norte.jpg">
+            <img id="sky_oficina_astrolab" src="images/fisica/tercer-piso/oficina-astrolab.jpg">
+            <img id="sky_sala_ricardo_amorin" src="images/fisica/tercer-piso/sala-ricardo-amorin.jpg">
+            <img id="sky_sala_antonela_monachesi" src="images/fisica/tercer-piso/sala-antonela-monachesi.jpg">
+            <img id="sky_oficina_coordinacion" src="images/fisica/tercer-piso/oficina-de-coordinacion.jpg">
+        </a-assets>
+
+        <!-- Hall Central -->
+        <a-sky id="sky_escena" src="#sky_hall_central"
+            animation__fadein="property: material.opacity; from: 0.5; to: 1; dur: 1000;  startEvents: fadein;"
+            animation__fadeout="property: material.opacity; from: 1; to: 0.5; dur: 1000; startEvents: fadeout;">
+        </a-sky>
+
+        <a-plane id="punto_hall_sur"  class="click_mouse" src="#arrow" position="-0.3 0.8 -3" rotation="45 0 0" onclick="goEscena('sky_escalera_pasillo_sur');" transparent="true"
+            animation="property: scale; from: 0.2 0.2 0; to: 0.3 0.3 0; easing: linear;dir: alternate; dur: 2000; loop: true">
+        </a-plane>
+
+        <a-plane id="punto_hall_norte"  class="click_mouse" src="#arrow" position="0.1 0.8 2.5" rotation="45 180 0" onclick="goEscena('sky_primer_hall_norte');" transparent="true"
+            animation="property: scale; from: 0.2 0.2 0; to: 0.3 0.3 0; easing: linear;dir: alternate; dur: 2000; loop: true">
+        </a-plane>
+
+        <a-plane id="punto_hall_up" class="click_mouse" src="#arrow" position="-2 1.2 0"  rotation="0 90 0" onclick="goEscena('sky_primer_hall_up');" transparent="true"
+            animation="property: scale; from: 0.2 0.2 0; to: 0.3 0.3 0; easing: linear;dir: alternate; dur: 2000; loop: true">
+        </a-plane>
+
+        <a-plane id="punto_hall_exit" class="click_mouse" src="#exit" position="3 1.2 -0.3" rotation="0 -90 0" onclick="goEscena('hall_exit');" transparent="true"
+            animation="property: scale; from: 0.2 0.2 0; to: 0.3 0.3 0; easing: linear;dir: alternate; dur: 2000; loop: true">
+        </a-plane>
+
+        <!-- <a-plane id="btn_placa" position="-2.3 1.08 -2" rotation="-10 5 -2"src="#enter" transparent= true class="click_mouse"  onclick="ficha_placa()"
+            animation="property: scale; from: 0.15 0.15 0.15; to: 0.25 0.25 0.25; easing: linear;dir: alternate; dur: 2000; loop: true">
+        </a-plane> -->
+    </a-scene>
+    <!-- End Hall Central -->
+
+
+
+
+
+
+
+    <!-- Modal Ficha al click -->
+    <div class="modal fade" id="modal_popup" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content" style="background-color: rgba(0,0,0,.0001) !important;">
+            <div class="modal-header">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                <span aria-hidden="true">&times;</span>
+            </button>
+            </div>
+            <div class="modal-body" style="text-align: center;">
+               <img id="modal_ficha" width="100%" src="images/ficha.jpg" />
+            </div>
+        </div>
+        </div>
+    </div>
+    <!-- Fin Modal Ficha -->
+
+    <!-- Modal Cargando  -->
+    <div class="modal fade" id="modal_cargando" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl" role="document">
+        <div class="modal-content" style="background-color: rgba(0,0,0,.0001) !important; width: 100%; ">
+            <!-- <div class="modal-header"><button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button></div> -->
+            <div class="modal-body" style="text-align: center;">
+                <img id="modal_carga" src="images/astronomia/nuevas/cargando.gif" />
+            </div>
+        </div>
+        </div>
+    </div>
+    <!-- Fin Modal -->
+
+</section>
+<script>
+    function ficha_modal(){$("#modal_popup").modal();}
+    // function ficha_placa(){$("#modal_placa_popup").modal();}
+
+    // $(document).ready(function() {
+    //     $("#modal_cargando").modal();       // executes when HTML-Document is loaded and DOM is ready
+    // });
+
+    // document.querySelector('a-assets').addEventListener('loaded', function () {
+    //     $('#modal_cargando').modal('hide');
+    //     document.getElementById('mapa_depto_astro1').style.display = "block"; 
+    // });
+
+    // document.querySelector('#img_1').addEventListener('load', function () {
+    //     $('#modal_cargando').modal('hide');
+    //     $("#modal_carga").modal('hide');
+    // });
+</script>
+</body>
+</html>
