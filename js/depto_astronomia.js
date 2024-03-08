@@ -5,7 +5,7 @@ function goEscena(escena){
 
     eliminarBotones();
     ocultarMapas();
-    document.getElementById('ficha').style.display = "none";
+    // document.getElementById('ficha').style.display = "none";
     document.getElementById('btn_placa').setAttribute('visible',false);
 
 

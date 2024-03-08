@@ -67,7 +67,15 @@
 } 
 
 @media (max-width: 767px) {
-.menu_aframe {
-    display: none;
+    .menu_aframe {
+        display: none;
+    }
 }
+
+@media (min-width: 576px)
+{
+    .modal-dialog-placa {
+        max-width: 1300px !important;
+        margin: 1.75rem 15% !important;
+    }
 }
