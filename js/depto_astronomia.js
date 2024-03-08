@@ -10,6 +10,7 @@ function goEscena(escena){
 
 
     if (escena == 'sky_escena_1'){
+        document.getElementById('titulo').innerHTML = "Departamento Astronomía";
         sky.setAttribute("src",'#img_1');
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro1");
@@ -29,7 +30,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_4')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_4";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_4"); 
         sky.emit('fadein')
         habilitarmapa("mapa_depto_astro4");
@@ -40,7 +41,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_5')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_5";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_5"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro5");
@@ -51,7 +52,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_6')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_6";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_6"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro6");
@@ -62,7 +63,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_7')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_7";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_7"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro7");
@@ -72,7 +73,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_8')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_8";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_8"); 
         sky.emit('fadein');
         crearBoton(scene, 'btn_escena_8', "#arrow", 'sky_escena_9', -1.8, 0.5, 0, 30, 90, 0);
@@ -81,7 +82,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_9')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_9";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_9"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro9");
@@ -91,17 +92,17 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_10')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_10";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_10"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro10");
         crearBoton(scene, 'btn_escena_10', "#arrow", 'sky_escena_11', -1.4, 0.55, 0.1, 30, 90, 0);
-        crearBoton(scene, 'btn_oficina_37', "#arrow", 'sky_escena_37',0, 1.6, -2, 0, 0, 0);
+        crearBoton(scene, 'btn_oficina_37', "#enter", 'sky_escena_37',0, 1.6, -2, 0, 0, 0);
         crearBoton(scene, 'btn_retorno_escena_9', "#arrow", 'sky_escena_9', 1.4, 0.45, -0.1, 30, 270, 0);
     }
     else if (escena == 'sky_escena_11')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_11";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_11"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro11");
@@ -110,7 +111,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_12')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_12";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_12"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro12");
@@ -119,7 +120,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_13')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_13";
+        document.getElementById('titulo').innerHTML = "Pasilllo";
         sky.setAttribute("src","#img_13"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro13");
@@ -128,7 +129,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_14')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_14";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_14"); 
         sky.emit('fadein');
         // cameraWra.setAttribute('rotation',{x:0,y:90,z:0});
@@ -139,7 +140,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_15')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_15";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_15"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro15");
@@ -150,7 +151,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_16')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_16";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_16"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro16");
@@ -159,7 +160,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_17')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_17";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_17"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro17");
@@ -171,7 +172,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_18')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_18";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_18"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro18");
@@ -180,7 +181,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_19')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_19";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_19"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro19");
@@ -191,7 +192,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_20')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_20";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_20"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro20");
@@ -203,7 +204,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_21')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_21";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_21"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro21");
@@ -213,7 +214,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_22')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_22";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_22"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro22");
@@ -223,7 +224,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_23')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_23";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_23"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro23");
@@ -232,7 +233,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_24')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_24";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_24"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro24");
@@ -240,7 +241,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_25')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_25";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_25"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro25");
@@ -250,7 +251,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_26')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_26";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_26"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro26");
@@ -259,7 +260,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_27')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_27";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_27"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro27");
@@ -271,7 +272,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_28')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_28";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_28"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro28");
@@ -280,7 +281,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_29')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_29";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_29"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro29");
@@ -289,7 +290,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_30')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_30";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_30"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro30");
@@ -299,7 +300,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_31')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_31";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_31"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro31");
@@ -310,7 +311,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_32')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_32";
+        document.getElementById('titulo').innerHTML = "Pasillo";
         sky.setAttribute("src","#img_32"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro32");
@@ -322,7 +323,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_33')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_33";
+        document.getElementById('titulo').innerHTML = "Telescopio";
         sky.setAttribute("src","#img_33"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro33");
@@ -330,7 +331,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_34')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_34";
+        document.getElementById('titulo').innerHTML = "Oficina Coordinación";
         sky.setAttribute("src","#img_34"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro34");
@@ -338,7 +339,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_35')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_35";
+        document.getElementById('titulo').innerHTML = "Oficina";
         sky.setAttribute("src","#img_35"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro35");
@@ -346,7 +347,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_36')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_36";
+        document.getElementById('titulo').innerHTML = "Oficina";
         sky.setAttribute("src","#img_36"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro36");
@@ -354,7 +355,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_37')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_37";
+        document.getElementById('titulo').innerHTML = "Oficina";
         sky.setAttribute("src","#img_37"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro37");
@@ -362,7 +363,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_38')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_38";
+        document.getElementById('titulo').innerHTML = "Oficina";
         sky.setAttribute("src","#img_38"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro38");
@@ -370,7 +371,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_39')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_39";
+        document.getElementById('titulo').innerHTML = "Oficina";
         sky.setAttribute("src","#img_39"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro39");
@@ -378,7 +379,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_40')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_40";
+        document.getElementById('titulo').innerHTML = "Oficina";
         sky.setAttribute("src","#img_40"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro40");
@@ -386,7 +387,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_41')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_41";
+        document.getElementById('titulo').innerHTML = "Oficina";
         sky.setAttribute("src","#img_41"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro41");
@@ -394,7 +395,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_42')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_42";
+        document.getElementById('titulo').innerHTML = "Oficina";
         sky.setAttribute("src","#img_42"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro42");
@@ -402,7 +403,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_43')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_43";
+        document.getElementById('titulo').innerHTML = "Oficina";
         sky.setAttribute("src","#img_43"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro43");
@@ -410,7 +411,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_44')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_44";
+        document.getElementById('titulo').innerHTML = "Oficina";
         sky.setAttribute("src","#img_44"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro44");
@@ -418,7 +419,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_45')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_45";
+        document.getElementById('titulo').innerHTML = "Oficina";
         sky.setAttribute("src","#img_45"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro45");
@@ -426,7 +427,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_46')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_46"; 
+        document.getElementById('titulo').innerHTML = "Oficina"; 
         sky.setAttribute("src","#img_46"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro46");
@@ -434,7 +435,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_47')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_47";
+        document.getElementById('titulo').innerHTML = "Salón Rodolfo Barbá";
         sky.setAttribute("src","#img_47"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro47");
@@ -442,7 +443,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_48')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_48";
+        document.getElementById('titulo').innerHTML = "Cocina";
         sky.setAttribute("src","#img_48"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro48");
@@ -450,7 +451,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_49')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_49";
+        document.getElementById('titulo').innerHTML = "Salón";
         sky.setAttribute("src","#img_49"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro49");
@@ -458,7 +459,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_pano1')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_pano1";
+        document.getElementById('titulo').innerHTML = "Exterior";
         sky.setAttribute("src","#img_pano1"); 
         sky.emit('fadein');
         crearBoton(scene, 'btn_escena_pano1N', "#arrow", 'sky_escena_pano2', -1.65, 0.3, -2, 300, 45, 0);
@@ -467,7 +468,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_pano2')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_pano2";
+        document.getElementById('titulo').innerHTML = "Exterior";
         sky.setAttribute("src","#img_pano2"); 
         sky.emit('fadein');
         crearBoton(scene, 'btn_escena_pano2', "#arrow", 'sky_escena_pano3', -0.8, 1.2, 3, 320, 150, 5);
@@ -475,7 +476,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_pano3')
     { 
-        document.getElementById('titulo').innerHTML = "sky_escena_pano3";
+        document.getElementById('titulo').innerHTML = "Exterior";
         sky.setAttribute("src","#img_pano3"); 
         sky.emit('fadein');
         crearBoton(scene, 'btn_retorno_pano3_1', "#arrow", 'sky_escena_pano1', -2.6, -0.3, -0.5, 320, 90, -5);
@@ -536,7 +537,7 @@ function eliminarBotones(){
     const botones = document.querySelectorAll('a-plane');
     var e = 0;
 
-    // Se eliminar todos los botones de la escena excepto boton placa
+    // Se elimina todos los botones de la escena excepto boton placa
     for (var i = 0, len = botones.length; i < len; i++) {
         e = botones[i];
         if (e.id != "btn_placa"){
