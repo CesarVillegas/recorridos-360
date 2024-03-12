@@ -5,7 +5,7 @@ function goEscena(escena){
 
     eliminarBotones();
     ocultarMapas();
-    // document.getElementById('ficha').style.display = "none";
+    // document.getElementById('ficha').style.display = "none";   
     document.getElementById('btn_placa').setAttribute('visible',false);
 
 
@@ -16,8 +16,11 @@ function goEscena(escena){
         habilitarmapa("mapa_depto_astro1");
         crearBoton(scene, 'btn_escena_1', "#enter", 'sky_escena_3', -2.5, 1.6, 0.25, 0, 90, 0);
         crearBoton(scene, 'btn_escena1_pano', "#arrow", 'sky_escena_pano1', -2.5, 3.2, 0.25, 0, 90, 0);
+
+        document.getElementById('src_placa').setAttribute("src",'images/astronomia/nuevas/placa.jpeg');
+        document.getElementById('src_placa').style.display = "block";
         document.getElementById('btn_placa').setAttribute('visible',true);
-        document.getElementById('modal_placa').style.display = "block";
+       
     }
     else if (escena == 'sky_escena_3'){
         document.getElementById('titulo').innerHTML = "Entrada Interior";
