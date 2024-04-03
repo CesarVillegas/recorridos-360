@@ -421,6 +421,7 @@ function goEscena(escena){
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro31");
         crearEtiqueta(scene, "tag_salon_31", "#salon", -3, 2.3, 0.15, 0, 90, 0);
+        crearBoton(scene, 'btn_oficina_47', "#enter", 'sky_escena_47', -3, 1.8, 0.15, 0, 90, 0);
         crearBoton(scene, 'btn_escena_31', "#arrow", 'sky_escena_32',-1.5, 0.2, 0, 20, 90, 0);
 
         crearEtiqueta(scene, "tag_cocina", "#cocina", -2.7, 2, -1.3, 0, 1, 0);
