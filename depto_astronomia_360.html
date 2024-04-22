@@ -2,7 +2,6 @@
 <html>
   <head>
     <meta charset="utf-8">
-    <link rel="shortcut icon" href="#">
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="css/estilo.css">
 
@@ -19,7 +18,7 @@
 <section class="section-20">
     <!-- Mapa asociados a las escenas -->
     <div class="menu_aframe">
-        <!-- <a id="ficha" style="color: #fff;" onclick="ficha_modal()">Ficha</a> -->
+        <a id="ficha" style="color: #fff; margin-left: 0px;margin-right: 0px;" onclick="ficha_modal()">Ficha</a>
         <img id="mapa_depto_astro1" style="display: none;" class="mapa" usemap="#mapeo" src="images/astronomia/mapas/mapa-1.png">
         <img id="mapa_depto_astro3" style="display: none;" class="mapa" usemap="#mapeo" src="images/astronomia/mapas/mapa-3.png">
         <img id="mapa_depto_astro4" style="display: none;" class="mapa" usemap="#mapeo" src="images/astronomia/mapas/mapa-4.png">
@@ -95,7 +94,7 @@
     <!-- Menu Superior -->
     <div class="menu_titulo">
         <div id="titulo" class="titulo_escena">Departamento Astronomía</div>
-        <div id="salir" class="subtitulo_escena"><a href="https://devvipuls.userena.digital/es/postgrado/programas/doctorado/astronomia/menu_360/" style="color: white;">Salir Recorrido</a></div>
+        <div id="salir" class="subtitulo_escena"><a href="https://vipuls.userena.digital/es/postgrado/programas/doctorado/astronomia/instalaciones/" style="color: white;">Salir Recorrido</a></div>
     </div>
 
     <a-scene id="escena" raycaster="objects: .click_mouse" cursor="rayOrigin: mouse"  style="width: 100%; height: 100%;position: absolute; top: 0; left: 0;" loading-screen="dotsColor: white; backgroundColor: black"  vr-mode-ui="enabled: false">
@@ -158,7 +157,6 @@
             <img id="estudiante_doctorado" src="images/astronomia/nuevas/sala-estudiantes.png">
             <img id="directora_depto" src="images/astronomia/nuevas/directora-depto.png">
             <img id="sala_reuniones" src="images/astronomia/nuevas/sala-reuniones.png">
-            
             <img id="bodega" src="images/astronomia/nuevas/bodega.png">
             <img id="coordinacion" src="images/astronomia/nuevas/coordinacion.png">
             <img id="impresora" src="images/astronomia/nuevas/impresora.png">
@@ -189,6 +187,23 @@
             animation="property: scale; from: 0.15 0.15 0.15; to: 0.25 0.25 0.25; easing: linear;dir: alternate; dur: 2000; loop: true">
         </a-plane>
     </a-scene>
+
+    <!-- Modal Ficha al click -->
+    <div class="modal fade" id="modal_ficha_popup" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content" style="background-color: rgba(0,0,0,.0001) !important; padding: 5px !important;">
+            <div class="modal-header">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                <span aria-hidden="true">&times;</span>
+            </button>
+            </div>
+            <div class="modal-body" style="padding: 1rem !important;padding: 5px !important; text-align: center;">
+                <img id="src_ficha" src="images/astronomia/ficha.jpg" />
+            </div>
+        </div>
+        </div>
+    </div>
+    <!-- Fin Modal Ficha -->
 
     <!-- Modal  -->
     <div class="modal fade" id="modal_placa_popup" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
@@ -222,24 +237,19 @@
 
 </section>
 
-
-
 <script>
+    function ficha_modal(){$("#modal_ficha_popup").modal();}
     function ficha_placa(){$("#modal_placa_popup").modal();}
 
     $(document).ready(function() {
         $("#modal_cargando").modal();       // executes when HTML-Document is loaded and DOM is ready
+        document.getElementById('ficha').style.display = 'none';
     });
 
     document.querySelector('a-assets').addEventListener('loaded', function () {
         $('#modal_cargando').modal('hide');
         document.getElementById('mapa_depto_astro1').style.display = "block"; 
     });
-
-    // document.querySelector('#img_1').addEventListener('load', function () {
-    //     $('#modal_cargando').modal('hide');
-    //     $("#modal_carga").modal('hide');
-    // });
 </script>
 </body>
 </html>
