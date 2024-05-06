@@ -446,6 +446,9 @@ function goEscena(escena){
     else if (escena == 'sky_escena_40')
     { 
         titulo.innerHTML = "Oficina";
+        ficha.style.display = "block";
+        src_ficha.setAttribute("src",'images/astronomia/fichas/ficha-sala-estudiantes.jpg');        
+        src_ficha.style.display = "block";
         sky.setAttribute("src","#img_40"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro40");
@@ -462,6 +465,9 @@ function goEscena(escena){
     else if (escena == 'sky_escena_42')
     { 
         titulo.innerHTML = "Oficina";
+        ficha.style.display = "block";
+        src_ficha.setAttribute("src",'images/astronomia/fichas/ficha-sala-estudiantes.jpg');        
+        src_ficha.style.display = "block";
         sky.setAttribute("src","#img_42"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro42");
@@ -503,7 +509,7 @@ function goEscena(escena){
     { 
         titulo.innerHTML = "Salón Rodolfo Barbá";
         ficha.style.display = "block";
-        src_ficha.setAttribute("src",'images/astronomia/ficha.jpg');
+        src_ficha.setAttribute("src",'images/astronomia/fichas/ficha-auditorio.jpg');
         src_ficha.style.display = "block";
 
         sky.setAttribute("src","#img_47"); 
@@ -523,7 +529,7 @@ function goEscena(escena){
     { 
         titulo.innerHTML = "Sala";
         ficha.style.display = "block";
-        src_ficha.setAttribute("src",'images/astronomia/ficha.jpg');
+        src_ficha.setAttribute("src",'images/astronomia/fichas/ficha-sala-reuniones.jpg');
         src_ficha.style.display = "block";
         sky.setAttribute("src","#img_49"); 
         sky.emit('fadein');
