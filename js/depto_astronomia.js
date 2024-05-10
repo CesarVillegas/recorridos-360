@@ -99,7 +99,7 @@ function goEscena(escena){
         sky.setAttribute("src","#img_9"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro9");
-        crearEtiqueta(scene, "tag_estudiante_doctorado", "#estudiante_doctorado",  -2.3, 2.1, 4, 0, 90, 0);
+        crearEtiqueta(scene, "tag_sala_academicos", "#sala_academicos",  -2.3, 2.1, 4, 0, 90, 0);
         crearBoton(scene, 'btn_oficina_39', "#enter", 'sky_escena_39', -2.3, 1.6, 4, 0, 90, 0);
         crearEtiqueta(scene, "tag_profesor_claustro", "#profesor_claustro",  -3.42, 2.2, -1.9, 0, 5, -1);
         crearBoton(scene, 'btn_oficina_37', "#enter", 'sky_escena_37',-3.42, 1.6, -1.9, 0, 10, 0);
@@ -154,7 +154,7 @@ function goEscena(escena){
         sky.setAttribute("src","#img_14"); 
         sky.emit('fadein');     // cameraWra.setAttribute('rotation',{x:0,y:90,z:0});
         habilitarmapa("mapa_depto_astro14");
-        crearEtiqueta(scene, "tag_estudiante_39", "#estudiante_doctorado", 0.1, 2.1, -2.6, 0, 0, -1);
+        crearEtiqueta(scene, "tag_sala_academicos", "#sala_academicos", 0.1, 2.1, -2.6, 0, 0, -1);
         crearBoton(scene, 'btn_oficina_39', "#enter", 'sky_escena_39', 0.1, 1.6, -2.6, 0, 0, -1);
         crearBoton(scene, 'btn_escena_14', "#arrow", 'sky_escena_15', -1.4, 0.6, 0, 30, 90, 1);
         crearBoton(scene, 'btn_retorno_escena_9a', "#arrow", 'sky_escena_9', 1.7, 0.2, -0.1, 20, 270, 0);
@@ -183,7 +183,7 @@ function goEscena(escena){
         crearBoton(scene, 'btn_telescopio_33a', "#arrow", 'sky_escena_33', 0.75, 0, 1.8, 270, 0, 200);
         crearEtiqueta(scene, "tag_estudiante_40", "#estudiante_doctorado", 1.6, 1.9, -2.2, 0, 0, -1);
         crearBoton(scene, 'btn_oficina_40', "#enter", 'sky_escena_40', 1.6, 1.5, -2.2, 0, 0, -1);
-        crearEtiqueta(scene, "tag_estudiante_41", "#estudiante_doctorado", -4.12, 2.1, -2.4, 0, 0, 0);
+        crearEtiqueta(scene, "tag_sala_academicos", "#sala_academicos", -4.12, 2.1, -2.4, 0, 0, 0);
         crearBoton(scene, 'btn_oficina_41', "#enter", 'sky_escena_41', -4.12, 1.7, -2.4, 0, 0, 0);
         crearBoton(scene, 'btn_retorno_escena_15', "#arrow", 'sky_escena_15', 1.7, 0.3, -0.1, 20, 270, 0);
         crearEtiqueta(scene, "tag_cowork", "#cowork", 0.5, 0.3, 1.14, 270, 180, 15);
@@ -196,7 +196,7 @@ function goEscena(escena){
         habilitarmapa("mapa_depto_astro17");
         crearEtiqueta(scene, "tag_estudiante_40", "#estudiante_doctorado", 4.75, 1.9, -2.6, 0, 0, -1.5);
         crearBoton(scene, 'btn_oficina_40', "#enter", 'sky_escena_40', 4.75, 1.5, -2.6, 0, 0, -1.5);
-        crearEtiqueta(scene, "tag_estudiante_41", "#estudiante_doctorado",  -0.55, 2, -2.3, 0, 0, -1);
+        crearEtiqueta(scene, "tag_sala_academicos", "#sala_academicos",  -0.55, 2, -2.3, 0, 0, -1);
         crearBoton(scene, 'btn_oficina_41', "#enter", 'sky_escena_41', -0.55, 1.6, -2.3, 0, 0, -1);
         crearBoton(scene, 'btn_escena_17', "#arrow", 'sky_escena_18', -1.4, 0.6, 0.1, 30, 90, 0);
         crearBoton(scene, 'btn_retorno_escena_16', "#arrow", 'sky_escena_16', 1.7, 0.3, -0.1, 20, 270, 0);
@@ -213,7 +213,7 @@ function goEscena(escena){
         crearBoton(scene, 'btn_escena_18', "#arrow", 'sky_escena_19',-1.4, 0.6, 0.1, 30, 90, 0);
         crearBoton(scene, 'btn_retorno_escena_17', "#arrow", 'sky_escena_17',1.7, 0.3, -0.1, 20, 270, 0);
         crearEtiqueta(scene, "tag_estudiante_43", "#estudiante_doctorado", -4.2, 1.9, 2.3, 0, 175, 0);  // crearBoton(scene, 'btn_oficina_43', "#enter", 'sky_escena_43',-4.2, 1.5, 2.3, 0, 180, 0);
-        crearEtiqueta(scene, "tag_estudiante_41", "#estudiante_doctorado", 2.7, 2, -2.3, 0, 0, -1.5);
+        crearEtiqueta(scene, "tag_sala_academicos", "#sala_academicos", 2.7, 2, -2.3, 0, 0, -1.5);
         crearBoton(scene, 'btn_oficina_41', "#enter", 'sky_escena_41', 2.7, 1.6, -2.3, 0, 0, -1.5);
         crearEtiqueta(scene, "tag_estudiante_42", "#estudiante_doctorado", -4.4, 1.9, -1.3, 0, 7, 0);// crearBoton(scene, 'btn_oficina_42', "#enter", 'sky_escena_42',-2.35, 1.5, -2, 0, 0, 0);
     }
