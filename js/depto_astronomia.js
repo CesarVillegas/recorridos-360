@@ -153,7 +153,7 @@ function goEscena(escena){
         titulo.innerHTML = "Pasillo";
         sky.setAttribute("src","#img_14"); 
         sky.emit('fadein');
-        cameraWra.setAttribute('rotation',{x:0,y:0,z:0});
+        cameraWra.setAttribute('rotation',{x:0,y:90,z:0});
         habilitarmapa("mapa_depto_astro14");
         crearEtiqueta(scene, "tag_sala_academicos", "#sala_academicos", 0.1, 2.1, -2.6, 0, 0, -1);
         crearBoton(scene, 'btn_oficina_39', "#enter", 'sky_escena_39', 0.1, 1.6, -2.6, 0, 0, -1);
