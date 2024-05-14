@@ -291,6 +291,7 @@ function goEscena(escena){
         titulo.innerHTML = "Pasillo";
         sky.setAttribute("src","#img_25"); 
         sky.emit('fadein');
+        cameraWra.setAttribute('rotation',{x:0,y:0,z:0});
         habilitarmapa("mapa_depto_astro25");
         crearEtiqueta(scene, "tag_directora_depto", "#directora_depto", -2.42, 2, -1.3, 0, 0, 0);
         crearBoton(scene, 'btn_oficina_44', "#enter", 'sky_escena_44',-2.42, 1.5, -1.3, 0, 0, 0);
