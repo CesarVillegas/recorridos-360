@@ -1,3 +1,5 @@
+var previous_scene = 0;
+
 function goEscena(escena){
     var scene = document.querySelector("a-scene");
     var sky = document.getElementById('sky_escena');
@@ -7,6 +9,9 @@ function goEscena(escena){
     var placa = document.getElementById('btn_placa');
     var src_placa = document.getElementById('src_placa');
     var cameraWra = document.querySelector('#cameraWrapper');
+
+    var rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
+    // console.log("rot.x: "+rot.x+", rot.y: "+rot.y+", rot.z: "+rot.z);
 
     eliminarBotones();
     ocultarMapas();
@@ -84,7 +89,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_8')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 8";
         sky.setAttribute("src","#img_8"); 
         sky.emit('fadein');
         crearEtiqueta(scene, "tag_oficina_directora", "#oficina_directora",  1.4, 2.1,-2, 0, 0, -2);
@@ -95,7 +100,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_9')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 9";
         sky.setAttribute("src","#img_9"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro9");
@@ -106,10 +111,11 @@ function goEscena(escena){
         crearBoton(scene, 'btn_escena_9', "#arrow", 'sky_escena_10', -1.4, 0.5, 0.03, 30, 90, 0);
         crearBoton(scene, 'btn_escena_9A', "#arrow", 'sky_escena_14', 0.05, 0.8, 1, 30, 180, 0);
         crearBoton(scene, 'btn_retorno_escena_8', "#arrow", 'sky_escena_8', 2.2, 1.15, -0.1, 45, 270, 0);
+        previous_scene = 9;
     }
     else if (escena == 'sky_escena_10')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 10";
         sky.setAttribute("src","#img_10"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro10");
@@ -120,7 +126,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_11')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 11";
         sky.setAttribute("src","#img_11"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro11");
@@ -140,7 +146,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_13')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 13";
         sky.setAttribute("src","#img_13"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro13");
@@ -150,20 +156,41 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_14')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 14";
         sky.setAttribute("src","#img_14"); 
         sky.emit('fadein');
-        cameraWra.setAttribute('rotation',{x:0,y:90,z:0});
+        if (rot.y == 180  && previous_scene == 9){ 
+            cameraWra.setAttribute('rotation',{x:0,y:90,z:0});
+            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
+            // console.log("(rot.y == 180  && previous_scene == 9) ==> rot.y: "+rot.y);
+        }
+        else if (rot.y == 90 && previous_scene == 9){
+            cameraWra.setAttribute('rotation',{x:0,y:0,z:0});
+            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
+            // console.log("rot.y == 90 && previous_scene == 9  rot.y: "+rot.y);
+        }
+        else if (rot.y == 0 && previous_scene == 9){
+            cameraWra.setAttribute('rotation',{x:0,y:270,z:0});
+            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
+            // console.log("(rot.y == 0 && previous_scene == 15), rot.y: "+rot.y);
+        }
+        else if (rot.y == 270 && previous_scene == 9){
+            cameraWra.setAttribute('rotation',{x:0,y:180,z:0});
+            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
+            // console.log("(rot.y == 0 && previous_scene == 15), rot.y: "+rot.y);
+        }
+
         habilitarmapa("mapa_depto_astro14");
         crearEtiqueta(scene, "tag_sala_academicos", "#sala_academicos", 0.1, 2.1, -2.6, 0, 0, -1);
         crearBoton(scene, 'btn_oficina_39', "#enter", 'sky_escena_39', 0.1, 1.6, -2.6, 0, 0, -1);
         crearBoton(scene, 'btn_escena_14', "#arrow", 'sky_escena_15', -1.4, 0.6, 0, 30, 90, 1);
         crearBoton(scene, 'btn_retorno_escena_9a', "#arrow", 'sky_escena_9', 1.7, 0.2, -0.1, 20, 270, 0);
         crearEtiqueta(scene, "tag_cowork", "#cowork", -1.5, 0.7, 1.1, 270, 180, 310);
+        previous_scene = 14;
     }
     else if (escena == 'sky_escena_15')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 15";
         sky.setAttribute("src","#img_15"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro15");
@@ -173,10 +200,11 @@ function goEscena(escena){
         crearBoton(scene, 'btn_telescopio_33', "#arrow", 'sky_escena_33', -1.05, 0, 2.4, 270, 0, 160);
         crearBoton(scene, 'btn_retorno_escena_14', "#arrow", 'sky_escena_14', 1.7, 0.3, -0.1, 20, 270, 0);
         crearEtiqueta(scene, "tag_cowork", "#cowork", -0.7, 0.34, 1.3, 270, 180, 340);
+        previous_scene = 15;
     }
     else if (escena == 'sky_escena_16')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 16";
         sky.setAttribute("src","#img_16"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro16");
@@ -191,7 +219,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_17')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 17";
         sky.setAttribute("src","#img_17"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro17");
@@ -204,10 +232,13 @@ function goEscena(escena){
         crearBoton(scene, 'btn_retorno_30', "#arrow", 'sky_escena_30',0.1, 0.2, 1.8, 20, 180, 0);
         crearEtiqueta(scene, "tag_salon_30", "#salon", 0.35, 2.16, 5.2, 0, 180, 1);
         crearEtiqueta(scene, "tag_cowork", "#cowork", 1.8, 0.5, 1, 270, 180, 45);
+        previous_scene = 17;
+        // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
+        // console.log("Pasillo 17 ==> rot.y: "+rot.y);
     }
     else if (escena == 'sky_escena_18')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 18";
         sky.setAttribute("src","#img_18"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro18");
@@ -220,7 +251,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_19')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 19";
         sky.setAttribute("src","#img_19"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro19");
@@ -233,7 +264,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_20')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 20";
         sky.setAttribute("src","#img_20"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro20");
@@ -248,7 +279,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_21')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 21";
         sky.setAttribute("src","#img_21"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro21");
@@ -260,7 +291,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_22')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 22";
         sky.setAttribute("src","#img_22"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro22");
@@ -268,39 +299,72 @@ function goEscena(escena){
         crearBoton(scene, 'btn_escena_22', "#arrow", 'sky_escena_23',-1.4, 0.6, 0, 30, 90, 0);
         crearBoton(scene, 'btn_escena_22a', "#arrow", 'sky_escena_25',-0.02, 0.5, 1.45, 20, 180, 0);
         crearBoton(scene, 'btn_retorno_escena_21', "#arrow", 'sky_escena_21',1.6, 0.2, 0, 20, 270, 0);
+        previous_scene = 22;
+
+        // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
+        // console.log("==> rot.y: "+rot.y);
     }
     else if (escena == 'sky_escena_23')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 23";
         sky.setAttribute("src","#img_23"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro23");
         crearBoton(scene, 'btn_escena_23', "#arrow", 'sky_escena_24',-1.3, 0.6, 0.1, 30, 90, 0);
         crearBoton(scene, 'btn_retorno_escena_22', "#arrow", 'sky_escena_22',1.7, 0.2, -0.1, 20, 270, 0);
+        previous_scene = 23;
+
+        // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
+        // console.log("==> rot.y: "+rot.y);
+
     }
     else if (escena == 'sky_escena_24')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 24";
         sky.setAttribute("src","#img_24"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro24");
         crearBoton(scene, 'btn_retorno_escena_23', "#arrow", 'sky_escena_23',1.4, 0.4, -0.3, 20, 270, -0.1);
+        previous_scene = 24;
     }
     else if (escena == 'sky_escena_25')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 25";
         sky.setAttribute("src","#img_25"); 
         sky.emit('fadein');
-        cameraWra.setAttribute('rotation',{x:0,y:0,z:0});
+
+        if (rot.y == 90 && previous_scene == 22){ 
+            cameraWra.setAttribute('rotation',{x:0,y:0,z:0});
+            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
+            // console.log("(rot.y == 90 && previous_scene == 22 ==> rot.y: "+rot.y);
+        }
+        else if (rot.y == 0 && previous_scene == 22){ 
+            cameraWra.setAttribute('rotation',{x:0,y:270,z:0});
+            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
+            // console.log("(rot.y == 0 && previous_scene == 22 ==> rot.y: "+rot.y);
+        }
+        else if (rot.y == 270 && previous_scene == 22){ 
+            cameraWra.setAttribute('rotation',{x:0,y:180,z:0});
+            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
+            // console.log("(rot.y == 0 && previous_scene == 22 ==> rot.y: "+rot.y);
+        }
+        else if (rot.y == 180 && previous_scene == 22){ 
+            cameraWra.setAttribute('rotation',{x:0,y:90,z:0});
+            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
+            // console.log("(rot.y == 0 && previous_scene == 22 ==> rot.y: "+rot.y);
+        }
+
+
         habilitarmapa("mapa_depto_astro25");
         crearEtiqueta(scene, "tag_directora_depto", "#directora_depto", -2.42, 2, -1.3, 0, 0, 0);
         crearBoton(scene, 'btn_oficina_44', "#enter", 'sky_escena_44',-2.42, 1.5, -1.3, 0, 0, 0);
         crearBoton(scene, 'btn_escena_25', "#arrow", 'sky_escena_26',-1.5, 0.5, 0, 20, 90, 0);
         crearBoton(scene, 'btn_retorno_escena_22a', "#arrow", 'sky_escena_22',1.8, 0.2, 0, 20, 270, -5);
+        previous_scene = 25;
     }
     else if (escena == 'sky_escena_26')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 26";
         sky.setAttribute("src","#img_26"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro26");
@@ -309,6 +373,7 @@ function goEscena(escena){
         crearBoton(scene, 'btn_oficina_44', "#enter", 'sky_escena_44',0.05, 1.5, -1.4, 0, 0, 0);
         crearEtiqueta(scene, "tag_profesor_claustro_45", "#profesor_claustro", -5.5, 1.9, -1.5, 0, 10, 1);
         crearBoton(scene, 'btn_retorno_escena_25a', "#arrow", 'sky_escena_25',1.8, 0.2, -0.2, 20, 270, -4);
+        previous_scene = 26;
     }
     else if (escena == 'sky_escena_27')
     { 
@@ -327,7 +392,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_28')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 28";
         sky.setAttribute("src","#img_28"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro28");
@@ -341,7 +406,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_29')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 29";
         sky.setAttribute("src","#img_29"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro29");
@@ -355,7 +420,28 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_30')
     { 
-        titulo.innerHTML = "Pasillo";
+        if (rot.y == 90 && previous_scene == 17){ 
+            cameraWra.setAttribute('rotation',{x:0,y:0,z:0});
+            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
+            // console.log("(rot.y == 90 && previous_scene == 17 ==> rot.y: "+rot.y);
+        }
+        else if (rot.y == 0 && previous_scene == 17){ 
+            cameraWra.setAttribute('rotation',{x:0,y:270,z:0});
+            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
+            // console.log("(rot.y == 0 && previous_scene == 17 ==> rot.y: "+rot.y);
+        }
+        else if (rot.y == 270 && previous_scene == 17){ 
+            cameraWra.setAttribute('rotation',{x:0,y:180,z:0});
+            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
+            // console.log("(rot.y == 270 && previous_scene == 17 ==> rot.y: "+rot.y);
+        }
+        else if (rot.y == 180 && previous_scene == 17){ 
+            cameraWra.setAttribute('rotation',{x:0,y:90,z:0});
+            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
+            // console.log("(rot.y == 180 && previous_scene == 17) ==> rot.y: "+rot.y);
+        }
+
+        titulo.innerHTML = "Pasillo 30";
         sky.setAttribute("src","#img_30"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro30");
@@ -365,7 +451,7 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_31')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 31";
         sky.setAttribute("src","#img_31"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro31");
@@ -375,10 +461,12 @@ function goEscena(escena){
         crearEtiqueta(scene, "tag_cocina", "#cocina", -2.7, 2, -1.3, 0, 1, 0);
         crearBoton(scene, 'btn_oficina_48', "#enter", 'sky_escena_48',-2.6, 1.6, -1.3, 0, 1, 0);
         crearBoton(scene, 'btn_retorno_escena_30', "#arrow", 'sky_escena_30',1.4, 0.4, -0.1, 20, 270, 0);
+
+        previous_scene = 31;
     }
     else if (escena == 'sky_escena_32')
     { 
-        titulo.innerHTML = "Pasillo";
+        titulo.innerHTML = "Pasillo 32";
         sky.setAttribute("src","#img_32"); 
         sky.emit('fadein');
         habilitarmapa("mapa_depto_astro32");
