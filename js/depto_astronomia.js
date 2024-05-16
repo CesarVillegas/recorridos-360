@@ -156,30 +156,21 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_14')
     { 
-        titulo.innerHTML = "Pasillo 14";
-        sky.setAttribute("src","#img_14"); 
-        sky.emit('fadein');
         if (rot.y == 180  && previous_scene == 9){ 
             cameraWra.setAttribute('rotation',{x:0,y:90,z:0});
-            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
-            // console.log("(rot.y == 180  && previous_scene == 9) ==> rot.y: "+rot.y);
         }
         else if (rot.y == 90 && previous_scene == 9){
             cameraWra.setAttribute('rotation',{x:0,y:0,z:0});
-            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
-            // console.log("rot.y == 90 && previous_scene == 9  rot.y: "+rot.y);
         }
         else if (rot.y == 0 && previous_scene == 9){
             cameraWra.setAttribute('rotation',{x:0,y:270,z:0});
-            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
-            // console.log("(rot.y == 0 && previous_scene == 15), rot.y: "+rot.y);
         }
         else if (rot.y == 270 && previous_scene == 9){
             cameraWra.setAttribute('rotation',{x:0,y:180,z:0});
-            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
-            // console.log("(rot.y == 0 && previous_scene == 15), rot.y: "+rot.y);
         }
-
+        titulo.innerHTML = "Pasillo 14";
+        sky.setAttribute("src","#img_14"); 
+        sky.emit('fadein');
         habilitarmapa("mapa_depto_astro14");
         crearEtiqueta(scene, "tag_sala_academicos", "#sala_academicos", 0.1, 2.1, -2.6, 0, 0, -1);
         crearBoton(scene, 'btn_oficina_39', "#enter", 'sky_escena_39', 0.1, 1.6, -2.6, 0, 0, -1);
@@ -233,8 +224,6 @@ function goEscena(escena){
         crearEtiqueta(scene, "tag_salon_30", "#salon", 0.35, 2.16, 5.2, 0, 180, 1);
         crearEtiqueta(scene, "tag_cowork", "#cowork", 1.8, 0.5, 1, 270, 180, 45);
         previous_scene = 17;
-        // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
-        // console.log("Pasillo 17 ==> rot.y: "+rot.y);
     }
     else if (escena == 'sky_escena_18')
     { 
@@ -275,7 +264,6 @@ function goEscena(escena){
         crearEtiqueta(scene, "tag_bodega", "#bodega", -2.8, 1.8, 2, 0, 180, 0);
         crearBoton(scene, 'btn_escena_20', "#arrow", 'sky_escena_21',-1.4, 0.6, 0, 30, 90, 0);
         crearBoton(scene, 'btn_retorno_escena_19', "#arrow", 'sky_escena_19',1.7, 0.3, -0.1, 20, 270, 0);
-        // crearBoton(scene, 'btn_oficina_21', "#enter", '#',-1.6, 1.9, 1.3, 0, 180, 0);
     }
     else if (escena == 'sky_escena_21')
     { 
@@ -300,9 +288,6 @@ function goEscena(escena){
         crearBoton(scene, 'btn_escena_22a', "#arrow", 'sky_escena_25',-0.02, 0.5, 1.45, 20, 180, 0);
         crearBoton(scene, 'btn_retorno_escena_21', "#arrow", 'sky_escena_21',1.6, 0.2, 0, 20, 270, 0);
         previous_scene = 22;
-
-        // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
-        // console.log("==> rot.y: "+rot.y);
     }
     else if (escena == 'sky_escena_23')
     { 
@@ -313,10 +298,6 @@ function goEscena(escena){
         crearBoton(scene, 'btn_escena_23', "#arrow", 'sky_escena_24',-1.3, 0.6, 0.1, 30, 90, 0);
         crearBoton(scene, 'btn_retorno_escena_22', "#arrow", 'sky_escena_22',1.7, 0.2, -0.1, 20, 270, 0);
         previous_scene = 23;
-
-        // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
-        // console.log("==> rot.y: "+rot.y);
-
     }
     else if (escena == 'sky_escena_24')
     { 
@@ -329,32 +310,21 @@ function goEscena(escena){
     }
     else if (escena == 'sky_escena_25')
     { 
-        titulo.innerHTML = "Pasillo 25";
-        sky.setAttribute("src","#img_25"); 
-        sky.emit('fadein');
-
         if (rot.y == 90 && previous_scene == 22){ 
             cameraWra.setAttribute('rotation',{x:0,y:0,z:0});
-            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
-            // console.log("(rot.y == 90 && previous_scene == 22 ==> rot.y: "+rot.y);
         }
         else if (rot.y == 0 && previous_scene == 22){ 
             cameraWra.setAttribute('rotation',{x:0,y:270,z:0});
-            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
-            // console.log("(rot.y == 0 && previous_scene == 22 ==> rot.y: "+rot.y);
         }
         else if (rot.y == 270 && previous_scene == 22){ 
             cameraWra.setAttribute('rotation',{x:0,y:180,z:0});
-            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
-            // console.log("(rot.y == 0 && previous_scene == 22 ==> rot.y: "+rot.y);
         }
         else if (rot.y == 180 && previous_scene == 22){ 
             cameraWra.setAttribute('rotation',{x:0,y:90,z:0});
-            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
-            // console.log("(rot.y == 0 && previous_scene == 22 ==> rot.y: "+rot.y);
         }
-
-
+        titulo.innerHTML = "Pasillo 25";
+        sky.setAttribute("src","#img_25"); 
+        sky.emit('fadein');
         habilitarmapa("mapa_depto_astro25");
         crearEtiqueta(scene, "tag_directora_depto", "#directora_depto", -2.42, 2, -1.3, 0, 0, 0);
         crearBoton(scene, 'btn_oficina_44', "#enter", 'sky_escena_44',-2.42, 1.5, -1.3, 0, 0, 0);
@@ -422,23 +392,15 @@ function goEscena(escena){
     { 
         if (rot.y == 90 && previous_scene == 17){ 
             cameraWra.setAttribute('rotation',{x:0,y:0,z:0});
-            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
-            // console.log("(rot.y == 90 && previous_scene == 17 ==> rot.y: "+rot.y);
         }
         else if (rot.y == 0 && previous_scene == 17){ 
             cameraWra.setAttribute('rotation',{x:0,y:270,z:0});
-            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
-            // console.log("(rot.y == 0 && previous_scene == 17 ==> rot.y: "+rot.y);
         }
         else if (rot.y == 270 && previous_scene == 17){ 
             cameraWra.setAttribute('rotation',{x:0,y:180,z:0});
-            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
-            // console.log("(rot.y == 270 && previous_scene == 17 ==> rot.y: "+rot.y);
         }
         else if (rot.y == 180 && previous_scene == 17){ 
             cameraWra.setAttribute('rotation',{x:0,y:90,z:0});
-            // rot = document.querySelector('#cameraWrapper').getAttribute('rotation');
-            // console.log("(rot.y == 180 && previous_scene == 17) ==> rot.y: "+rot.y);
         }
 
         titulo.innerHTML = "Pasillo 30";
