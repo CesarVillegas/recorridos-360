@@ -1,0 +1,259 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/estilo.css">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script type="text/javascript" src="js/jquery-3.7.1.min.js"></script>
+    <script type="text/javascript" src="js/aframe.min.js"></script>
+    <script type="text/javascript" src="js/mg_astronomia.js"></script>
+    <script type="text/javascript" src="js/bootstrap.min.js"></script>
+  </head>
+  <body>
+
+<!-- Page -->
+<section class="section-20">
+    <!-- Mapa asociados a las escenas -->
+    <div class="menu_aframe">
+        <a id="ficha" style="color: #fff; margin-left: 0px;margin-right: 0px;" onclick="ficha_modal()">Ficha</a>
+        <img id="mapa_depto_astro1" style="display: none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-1.png">
+        <img id="mapa_depto_astro3" style="display: none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-3.png">
+        <img id="mapa_depto_astro4" style="display: none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-4.png">
+        <img id="mapa_depto_astro5" style="display: none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-5.png">
+        <img id="mapa_depto_astro6" style="display: none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-6.png">
+        <img id="mapa_depto_astro7" style="display: none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-7.png">
+        <img id="mapa_depto_astro8" style="display: none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-8.png">
+        <img id="mapa_depto_astro9" style="display: none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-9.png">
+        <img id="mapa_depto_astro10" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-10.png">
+        <img id="mapa_depto_astro11" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-11.png">
+        <img id="mapa_depto_astro12" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-12.png">
+        <img id="mapa_depto_astro13" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-13.png">
+        <img id="mapa_depto_astro14" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-14.png">
+        <img id="mapa_depto_astro15" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-15.png">
+        <img id="mapa_depto_astro16" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-16.png">
+        <img id="mapa_depto_astro17" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-17.png">
+        <img id="mapa_depto_astro18" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-18.png">
+        <img id="mapa_depto_astro19" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-19.png">
+        <img id="mapa_depto_astro20" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-20.png">
+        <img id="mapa_depto_astro21" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-21.png">
+        <img id="mapa_depto_astro22" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-22.png">
+        <img id="mapa_depto_astro23" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-23.png">
+        <img id="mapa_depto_astro24" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-24.png">
+        <img id="mapa_depto_astro25" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-25.png">
+        <img id="mapa_depto_astro26" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-26.png">
+        <img id="mapa_depto_astro27" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-27.png">
+        <img id="mapa_depto_astro28" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-28.png">
+        <img id="mapa_depto_astro29" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-29.png">
+        <img id="mapa_depto_astro30" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-30.png">
+        <img id="mapa_depto_astro31" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-31.png">
+        <img id="mapa_depto_astro32" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-32.png">
+        <img id="mapa_depto_astro33" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-33.png">
+        <img id="mapa_depto_astro34" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-34.png">
+        <img id="mapa_depto_astro35" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-35.png">
+        <img id="mapa_depto_astro36" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-36.png">
+        <img id="mapa_depto_astro37" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-37.png">
+        <img id="mapa_depto_astro38" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-38.png">
+        <img id="mapa_depto_astro39" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-39.png">
+        <img id="mapa_depto_astro40" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-40.png">
+        <img id="mapa_depto_astro41" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-41.png">
+        <img id="mapa_depto_astro42" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-42.png">
+        <img id="mapa_depto_astro43" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-43.png">
+        <img id="mapa_depto_astro44" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-44.png">
+        <img id="mapa_depto_astro45" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-45.png">
+        <img id="mapa_depto_astro46" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-46.png">
+        <img id="mapa_depto_astro47" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-47.png">
+        <img id="mapa_depto_astro48" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-48.png">
+        <img id="mapa_depto_astro49" style="display:none;" class="mapa" usemap="#mapeo" src="images/mg_astronomia/mapas/mapa-49.png">
+        <map name="mapeo">
+            <area shape="rect" alt="A0" coords="9,28,39,59" onClick="goEscena('sky_escena_1');">
+            <area shape="rect" alt="A1" coords="9,90,39,116" onClick="goEscena('sky_escena_35');">
+            <area shape="rect" alt="A1" coords="9,118,39,145" onClick="goEscena('sky_escena_36');">
+            <area shape="rect" alt="A2" coords="9,174,39,205" onClick="goEscena('sky_escena_37');">
+            <area shape="rect" alt="A3" coords="9,206,39,235" onClick="goEscena('sky_escena_38');">
+            <area shape="rect" alt="oficina_coordinacion" coords="63,62,93,89" onClick="goEscena('sky_escena_34');">
+            <area shape="rect" alt="A5" coords="62,175,90,205" onClick="goEscena('sky_escena_39');">
+            <area shape="rect" alt="A6" coords="91,175,118,205" onClick="goEscena('sky_escena_40');">
+            <area shape="rect" alt="A7" coords="119,175,146,205" onClick="goEscena('sky_escena_41');">
+            <area shape="rect" alt="A8" coords="147,175,175,205" onClick="goEscena('sky_escena_42');">
+            <area shape="rect" alt="A9" coords="112,13,185,93" onClick="goEscena('sky_escena_47');">
+            <area shape="rect" alt="A10" coords="129,94,144,120" onClick="goEscena('sky_escena_48');">
+            <area shape="rect" alt="A11" coords="157,121,186,151" onClick="goEscena('sky_escena_43');">
+            <area shape="rect" alt="A12" coords="189,28,261,66" onClick="goEscena('sky_escena_49');">
+            <area shape="rect" alt="A13" coords="215,66,247,93" onClick="goEscena('sky_escena_46');">
+            <area shape="rect" alt="A14" coords="215,94,247,122" onClick="goEscena('sky_escena_45');">
+            <area shape="rect" alt="A15" coords="215,124,247,150" onClick="goEscena('sky_escena_44');">
+            <area shape="rect" alt="pasillo1" coords="40,110,65,137" onClick="goEscena('sky_escena_8');">
+            <area shape="rect" alt="pasillo2" coords="122,150,156,174" onClick="goEscena('sky_escena_19');">
+            <area shape="rect" alt="pasillo3" coords="199,94,216,123" onClick="goEscena('sky_escena_27');">
+        </map>
+    </div>
+
+    <!-- Menu Superior -->
+    <div class="menu_titulo">
+        <div id="titulo" class="titulo_escena">Departamento Astronomía</div>
+        <div id="salir" class="subtitulo_escena"><a href="https://vipuls.userena.cl/es/postgrado/programas/magister/astronomia/instalaciones/" style="color: white;">Salir Recorrido</a></div>
+    </div>
+
+    <a-scene id="escena" raycaster="objects: .click_mouse" cursor="rayOrigin: mouse"  style="width: 100%; height: 100%;position: absolute; top: 0; left: 0;" loading-screen="dotsColor: white; backgroundColor: black"  vr-mode-ui="enabled: false">
+        <a-entity id='cameraWrapper' rotation="0 90 0">
+            <a-camera id="camera" look-controls wasd-controls-enabled="false"></a-camera>
+        </a-entity>
+        <a-assets>
+            <img id="enter" src="images/enter-icon.png">
+            <img id="arrow" src="images/up-icon.png">
+            <img id="info" src="images/info-icon.png">
+            <img id="img_1" src="images/mg_astronomia/nuevas/1.jpg">
+            <img id="img_3" src="images/mg_astronomia/nuevas/3.jpg">
+            <img id="img_4" src="images/mg_astronomia/nuevas/4.jpg">
+            <img id="img_5" src="images/mg_astronomia/nuevas/5.jpg">
+            <img id="img_6" src="images/mg_astronomia/nuevas/6.jpg">
+            <img id="img_7" src="images/mg_astronomia/nuevas/7.jpg">
+            <img id="img_8" src="images/mg_astronomia/nuevas/8.jpg">
+            <img id="img_9" src="images/mg_astronomia/nuevas/9.jpg">
+            <img id="img_10" src="images/mg_astronomia/nuevas/10.jpg">
+            <img id="img_11" src="images/mg_astronomia/nuevas/11.jpg">
+            <img id="img_12" src="images/mg_astronomia/nuevas/12.jpg">
+            <img id="img_13" src="images/mg_astronomia/nuevas/13.jpg">
+            <img id="img_14" src="images/mg_astronomia/nuevas/14.jpg">
+            <img id="img_15" src="images/mg_astronomia/nuevas/15.jpg">
+            <img id="img_16" src="images/mg_astronomia/nuevas/16.jpg">
+            <img id="img_17" src="images/mg_astronomia/nuevas/17.jpg">
+            <img id="img_18" src="images/mg_astronomia/nuevas/18.jpg">
+            <img id="img_19" src="images/mg_astronomia/nuevas/19.jpg">
+            <img id="img_20" src="images/mg_astronomia/nuevas/20.jpg">
+            <img id="img_21" src="images/mg_astronomia/nuevas/21.jpg">
+            <img id="img_22" src="images/mg_astronomia/nuevas/22.jpg">
+            <img id="img_23" src="images/mg_astronomia/nuevas/23.jpg">
+            <img id="img_24" src="images/mg_astronomia/nuevas/24.jpg">
+            <img id="img_25" src="images/mg_astronomia/nuevas/25.jpg">
+            <img id="img_26" src="images/mg_astronomia/nuevas/26.jpg">
+            <img id="img_27" src="images/mg_astronomia/nuevas/27.jpg">
+            <img id="img_28" src="images/mg_astronomia/nuevas/28.jpg">
+            <img id="img_29" src="images/mg_astronomia/nuevas/29.jpg">
+            <img id="img_30" src="images/mg_astronomia/nuevas/30.jpg">
+            <img id="img_31" src="images/mg_astronomia/nuevas/31.jpg">
+            <img id="img_32" src="images/mg_astronomia/nuevas/32.jpg">
+            <img id="img_33" src="images/mg_astronomia/nuevas/33.jpg">
+            <img id="img_34" src="images/mg_astronomia/nuevas/34.jpg">
+            <img id="img_35" src="images/mg_astronomia/nuevas/35.jpg">
+            <img id="img_36" src="images/mg_astronomia/nuevas/36.jpg">
+            <img id="img_37" src="images/mg_astronomia/nuevas/37.jpg">
+            <img id="img_38" src="images/mg_astronomia/nuevas/38.jpg">
+            <img id="img_39" src="images/mg_astronomia/nuevas/39.jpg">
+            <img id="img_40" src="images/mg_astronomia/nuevas/40.jpg">
+            <img id="img_41" src="images/mg_astronomia/nuevas/41.jpg">
+            <img id="img_42" src="images/mg_astronomia/nuevas/42.jpg">
+            <img id="img_43" src="images/mg_astronomia/nuevas/43.jpg">
+            <img id="img_44" src="images/mg_astronomia/nuevas/44.jpg">
+            <img id="img_45" src="images/mg_astronomia/nuevas/45.jpg">
+            <img id="img_46" src="images/mg_astronomia/nuevas/46.jpg">
+            <img id="img_47" src="images/mg_astronomia/nuevas/47.jpg">
+            <img id="img_48" src="images/mg_astronomia/nuevas/48.jpg">
+            <img id="img_49" src="images/mg_astronomia/nuevas/49.jpg">
+            <img id="profesor_claustro" src="images/mg_astronomia/nuevas/profesor-claustro.png">
+            <img id="oficina_directora" src="images/mg_astronomia/nuevas/oficina-directora.png">
+            <img id="estudiante_doctorado" src="images/mg_astronomia/nuevas/sala-estudiantes.png">
+            <img id="sala_academicos" src="images/mg_astronomia/nuevas/sala-academicos.png">
+            <img id="directora_depto" src="images/mg_astronomia/nuevas/directora-depto.png">
+            <img id="sala_reuniones" src="images/mg_astronomia/nuevas/sala-reuniones.png">
+            <img id="bodega" src="images/mg_astronomia/nuevas/bodega.png">
+            <img id="coordinacion" src="images/mg_astronomia/nuevas/coordinacion.png">
+            <img id="impresora" src="images/mg_astronomia/nuevas/impresora.png">
+            <img id="salon" src="images/mg_astronomia/nuevas/salon-rodolfo.png">
+            <img id="cowork" src="images/mg_astronomia/nuevas/cowork.png">
+            <img id="cocina" src="images/mg_astronomia/nuevas/cocina.png">
+            <img id="img_pano1" src="images/mg_astronomia/nuevas/pano1.jpeg">
+            <img id="img_pano2" src="images/mg_astronomia/nuevas/pano2.jpeg">
+            <img id="img_pano3" src="images/mg_astronomia/nuevas/pano3.jpeg">
+            <img id="img_placa" src="images/mg_astronomia/nuevas/placa.jpeg">
+            <img id="img_placa_mini" src="images/mg_astronomia/nuevas/placa-mini.jpeg">
+        </a-assets>
+
+        <a-sky id="sky_escena" src="#img_1"
+            animation__fadein="property: material.opacity; from: 0.5; to: 1; dur: 1000;  startEvents: fadein;"
+            animation__fadeout="property: material.opacity; from: 1; to: 0.5; dur: 1000; startEvents: fadeout;">
+        </a-sky>
+
+        <a-plane id="btn_escena_1" onclick="goEscena('sky_escena_3');" class="click_mouse" src="#enter" position="-2.5 1.6 0.25" rotation="0 90 0" transparent="true"
+            animation="property: scale; from: 0.2 0.2 0; to: 0.3 0.3 0; easing: linear;dir: alternate; dur: 2000; loop: true">
+        </a-plane>
+
+        <a-plane id="btn_escena1_pano" onclick="goEscena('sky_escena_pano1');"  class="click_mouse" src="#arrow" position="-2.5 3.2 0.25" rotation="0 90 0" transparent="true"
+            animation="property: scale; from: 0.2 0.2 0; to: 0.3 0.3 0; easing: linear;dir: alternate; dur: 2000; loop: true">
+        </a-plane>
+
+        <a-plane id="btn_placa" onclick="ficha_placa()" position="-2.3 1.08 -2" rotation="-10 5 -2"src="#info" transparent= true class="click_mouse" 
+            animation="property: scale; from: 0.15 0.15 0.15; to: 0.25 0.25 0.25; easing: linear;dir: alternate; dur: 2000; loop: true">
+        </a-plane>
+    </a-scene>
+
+    <!-- Modal Ficha al click -->
+    <div class="modal fade" id="modal_ficha_popup" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content" style="background-color: rgba(0,0,0,.0001) !important; padding: 5px !important;">
+            <div class="modal-header">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                <span aria-hidden="true">&times;</span>
+            </button>
+            </div>
+            <div class="modal-body" style="padding: 1rem !important;padding: 5px !important; text-align: center;">
+                <img id="src_ficha" src="images/mg_astronomia/ficha.jpg" />
+            </div>
+        </div>
+        </div>
+    </div>
+    <!-- Fin Modal Ficha -->
+
+    <!-- Modal  -->
+    <div class="modal fade" id="modal_placa_popup" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-placa" role="document">
+        <div class="modal-content" style="background-color: rgba(0,0,0,.0001) !important; ">
+            <div class="modal-header">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                <span aria-hidden="true">&times;</span>
+            </button>
+            </div>
+            <div class="modal-body" style="text-align: center;">
+                <img id="src_placa" class="img-fluid" src="images/mg_astronomia/nuevas/placa.jpeg" />
+            </div>
+        </div>
+        </div>
+    </div>
+    <!-- Fin Modal -->
+
+    <!-- Modal Cargando  -->
+    <div class="modal fade" id="modal_cargando" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered" role="document">
+            
+            <div class="modal-content" style="background-color: rgba(0,0,0,.01) !important; border: none; box-shadow: none;">
+                
+                <div class="modal-body" style="text-align: center;">
+                    <img id="modal_carga" src="images/mg_astronomia/nuevas/cargando.gif" style="width: 150px; height: auto;" />
+                </div>
+                
+            </div>
+        </div>
+    </div>
+    <!-- Fin Modal -->
+
+</section>
+
+<script>
+    function ficha_modal(){$("#modal_ficha_popup").modal();}
+    function ficha_placa(){$("#modal_placa_popup").modal();}
+
+    $(document).ready(function() {
+        $("#modal_cargando").modal();       // executes when HTML-Document is loaded and DOM is ready
+        document.getElementById('ficha').style.display = 'none';
+    });
+
+    document.querySelector('a-assets').addEventListener('loaded', function () {
+        $('#modal_cargando').modal('hide');
+        document.getElementById('mapa_depto_astro1').style.display = "block"; 
+    });
+</script>
+</body>
+</html>
